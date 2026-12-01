@@ -69,10 +69,10 @@ const About = () => {
             <Card className="bg-dark text-white shadow-lg p-4 rounded-4 about-card">
               <Card.Body>
                 <Card.Text className="fs-5">
-                  <strong>Aatish Kumar</strong>, a tech enthusiast and full-stack developer,
+                  <strong>Shreya Sneha</strong>, a tech enthusiast and full-stack developer,
                   built JobSync with the mission to simplify the job-hunting experience.
                   With experience in backend APIs, UI design, and AI integration,
-                  Aatish blends functionality with simplicity, creating tools that
+                  Shreya blends functionality with simplicity, creating tools that
                   actually help people move forward in their careers.
                 </Card.Text>
               </Card.Body>

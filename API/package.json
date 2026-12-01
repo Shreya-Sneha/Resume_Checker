@@ -12,7 +12,7 @@
   "engines": {
     "node": ">=18"
   },
-  "author": "AK",
+  "author": "SS",
   "license": "ISC",
   "dependencies": {
     "@azure-rest/ai-inference": "latest",

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
-  const initials = "AK"; 
+  const initials = "SS"; 
   
   return (
     <footer className="bg-black text-white py-2 mt-auto">
@@ -22,13 +22,13 @@ const Footer = () => {
           >
             {initials}
           </div>
-          <span className="fw-semibold">JobSync by Aatish Kumar</span>
+          <span className="fw-semibold">JobSync by Shreya Sneha</span>
         </div>
 
         <div className="text-center text-md-start mb-3 mb-md-0">
           <Link to="/about" className="text-white text-decoration-none me-3">About</Link>
           <a
-            href="https://itzaatish.github.io/Portfolio/#/contact"
+            href="https://Shreya-Sneha.github.io/Portfolio/#/contact"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white text-decoration-none me-3"
